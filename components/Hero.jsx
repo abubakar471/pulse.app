@@ -17,7 +17,7 @@ const Hero = () => {
                 </Link>
 
                 <Link href={"/sign-up"} className='px-4 py-2 rounded-full text-lg text-neutral-100 bg-neutral-800'>
-                    Fuck me daddy
+                    Fuck me baddies
                 </Link>
             </div>
         </div>
